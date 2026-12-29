@@ -1,0 +1,12 @@
+# Python & environment
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets (API keys must never be committed)
+.streamlit/secrets.toml
+
+# OS noise
+.DS_Store
+Thumbs.db

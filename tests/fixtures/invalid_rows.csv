@@ -1,0 +1,4 @@
+transaction_id,timestamp,sender_account,receiver_account,amount,channel,city,sender_account_age_days
+T001,2026-11-01 10:00:00,ACC1,ACC2,5000,mobile,Актобе,100
+T001,bad-date,ACC1,ACC2,-1500,mobile,Актобе,100
+T003,2026-11-01 12:00:00,ACC1,,нечисло,card,Астана,-3
